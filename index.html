@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Digital Academic Portfolio · ISC101</title>
+<meta name="claude:search" content="A two-student ISC101 Introduction to Computing academic portfolio for BSIS 1A. Sections: Home, About Us, Accomplishments, Projects (Lynn Conway infographic, computer history timeline, quiz data bar chart), Skills and Reflection. Sky blue, azure and cream design.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{--sky:#B8D8F0;--sky-soft:#E4F1FA;--azure:#3A78B0;--azure-deep:#2F5F8F;--cream:#FFF9EC;--cream-deep:#F6EFDB;--ink:#24415C;--card:#FFFDF7;--chip:#FFF9EC;
+--head:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"Public Sans","Segoe UI",Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--sky:#2C6E9B;--sky-soft:#12385A;--azure:#6DB8FF;--azure-deep:#9FD3FF;--cream:#0C2238;--cream-deep:#14314E;--ink:#FFF9EC;--card:#10304D;--chip:#0C2238}}
+:root[data-theme="dark"]{--sky:#2C6E9B;--sky-soft:#12385A;--azure:#6DB8FF;--azure-deep:#9FD3FF;--cream:#0C2238;--cream-deep:#14314E;--ink:#FFF9EC;--card:#10304D;--chip:#0C2238}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.02rem/1.65 var(--body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#2F5F8F;z-index:30}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0 0 .5em}
+a{color:var(--azure)}
+:focus-visible{outline:3px solid var(--azure);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#2F5F8F;display:flex;gap:.25rem;overflow-x:auto;padding:.5rem .75rem}
+nav a{color:#FFF9EC;text-decoration:none;padding:.45rem .85rem;border-radius:99px;white-space:nowrap;font-weight:600;font-size:.92rem}
+nav a:hover,nav a.on{background:#B8D8F0;color:#24415C}
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
+section{padding:3.5rem 0}
+section:nth-of-type(even){background:var(--cream-deep)}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);color:var(--azure-deep)}
+.lead{max-width:62ch}
+#home{background:linear-gradient(135deg,#CFE5F7 0%,#E4F1FA 55%,#FFF9EC 100%);color:#24415C;padding:4.5rem 0 5rem;position:relative;overflow:hidden}
+#home::after{content:"";position:absolute;right:-6rem;bottom:-7rem;width:22rem;height:22rem;border-radius:50%;background:#B8D8F0;opacity:.75}
+#home .wrap{position:relative;z-index:1}
+#home h1{font-size:clamp(2.2rem,7vw,4.2rem);color:#2F5F8F}
+#home p{max-width:48ch;font-size:1.12rem}
+.tag{display:inline-block;background:#FFF9EC;color:#2F5F8F;padding:.3rem .9rem;border-radius:99px;font-weight:600;margin-bottom:1rem}
+.btn{display:inline-block;margin-top:1rem;background:#2F5F8F;color:#FFF9EC;text-decoration:none;padding:.75rem 1.4rem;border-radius:.6rem;font-weight:600}
+.btn:hover{background:#3A78B0}
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.card{background:var(--card);border:2px solid var(--sky);border-radius:1rem;padding:1.2rem}
+.card h3{font-size:1.15rem;color:var(--azure-deep)}
+.card small{display:block;color:var(--azure);font-weight:600;margin-bottom:.4rem}
+.me{display:flex;gap:1rem;align-items:center;margin-bottom:.8rem}
+.photo{flex:none;width:5rem;height:5rem;border-radius:50%;background:var(--sky);border:4px solid var(--azure);display:grid;place-items:center;font:700 1.6rem var(--head);color:#2F5F8F}
+.me h3{margin:0}
+.motto{background:var(--sky);color:#24415C;border-radius:.7rem;padding:.6rem 1rem;font-weight:700;text-align:center;margin:1rem 0}
+.facts{list-style:none;padding:0;margin:0}
+.facts li{padding:.45rem 0;border-bottom:2px dotted var(--sky)}
+.facts b{color:var(--azure-deep)}
+a.shot{text-decoration:none}
+.shot{position:relative;overflow:hidden;height:13rem;border-radius:.6rem;margin-bottom:.9rem;background:repeating-linear-gradient(45deg,var(--sky-soft),var(--sky-soft) 12px,var(--cream) 12px,var(--cream) 24px);display:grid;place-items:center;text-align:center;padding:.5rem;color:var(--azure-deep);font-weight:600;border:2px dashed var(--azure)}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--card)}
+.proj .card{border-color:var(--azure)}
+details{margin-top:.7rem}
+summary{cursor:pointer;font-weight:600;color:var(--azure)}
+details ul{padding-left:1.2rem;margin:.6rem 0 0}
+.wide{grid-column:1/-1}
+.chart{display:flex;align-items:flex-end;gap:.4rem;height:12rem;border-bottom:3px solid var(--azure-deep);position:relative;padding:0 .2rem;margin-top:1rem}
+.chart::before{content:"Average: 80";position:absolute;left:0;right:0;bottom:80%;border-top:3px dashed #3A78B0;font-size:.8rem;font-weight:600;color:var(--azure-deep);text-align:right}
+.chart div{flex:1;background:var(--azure);border-radius:.4rem .4rem 0 0;position:relative;min-width:0}
+.chart div.low{background:#B8D8F0}
+.chart span{position:absolute;top:-1.35rem;left:0;right:0;text-align:center;font-size:.78rem;font-weight:600}
+.labels{display:flex;gap:.4rem;padding:.3rem .2rem 0;font-size:.75rem;text-align:center;font-weight:600}
+.labels span{flex:1}
+.key{font-size:.9rem;margin-top:.8rem}
+.key i{display:inline-block;width:.9rem;height:.9rem;border-radius:3px;vertical-align:-2px;margin-right:.3rem}
+.stats{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.stats span{background:var(--sky);color:#24415C;border-radius:.6rem;padding:.35rem .8rem;font-weight:600;font-size:.92rem}
+.skills li{margin:.3rem 0}
+.refl{display:grid;gap:1rem}
+.refl blockquote{margin:0;background:var(--card);border-left:8px solid var(--azure);border-radius:.4rem 1rem 1rem .4rem;padding:1rem 1.25rem}
+footer{background:#2F5F8F;color:#FFF9EC;text-align:center;padding:1.5rem 1rem;font-size:.92rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>:<style>
+.proj .card{overflow:hidden !important}
+.proj .shot{display:block !important;position:relative !important;margin:-1.2rem -1.2rem 1rem !important;height:14rem !important;border:none !important;border-radius:0 !important;padding:0 !important;background:none !important}
+.proj .shot img{position:absolute !important;top:0;left:0;width:100% !important;height:100% !important;object-fit:cover !important;object-position:top center !important}
+</style>
+</head>
+<body>
+<nav aria-label="Portfolio sections"><a href="#home">Home</a><a href="#about">About Us</a><a href="#accomplishments">Accomplishments</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#reflection">Reflection</a></nav>
+
+<section id="home"><div class="wrap">
+  <span class="tag">ISC101 · BSIS 1st Year, Section 1A</span>
+  <h1>Our Digital Academic Portfolio</h1>
+  <p>We are Cathy D. Baroc and Kimberly Marie M. Pasaylo. This portfolio shows what we created, practiced and learned in Introduction to Computing.</p>
+  <a class="btn" href="#projects">See our projects</a>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>Student profile</h2>
+  <div class="grid">
+    <article class="card">
+      <div class="me"><div class="photo" style="position:relative;overflow:hidden;width:5rem;height:5rem;border-radius:50%;flex:none"><span aria-hidden="true">CB</span><img src="images/cathy-profile.jpg" alt="Cathy D. Baroc" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center 20%" onerror="this.style.display='none'"></div><div><h3>Cathy D. Baroc</h3><small>BSIS Student · 1st year 1A</small></div></div>
+      <p>Hello! I am a Bachelor of Science in Information Systems student. I enjoy learning new things, developing useful skills, and challenging myself to become better. I am interested in technology and in discovering what I can achieve through practice and determination.</p>
+      <div class="motto">Small Steps, Big Progress</div>
+      <h3>Educational background</h3>
+      <ul class="facts">
+        <li><b>College:</b> BS Information Systems, State University of Northern Negros</li>
+        <li><b>Senior High:</b> Computer System Servicing, Escalante National High School</li>
+        <li><b>Junior High:</b> Old Poblation National High School</li>
+        <li><b>Elementary:</b> Escalante Elementary School</li>
+      </ul>
+    </article>
+    <article class="card">
+      <div class="me"><div class="photo" style="position:relative;overflow:hidden;width:5rem;height:5rem;border-radius:50%;flex:none"><span aria-hidden="true">KP</span><img src="images/kimberly-profile.jpg" alt="Kimberly Marie M. Pasaylo" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center 20%" onerror="this.style.display='none'"></div><div><h3>Kimberly Marie M. Pasaylo</h3><small>BSIS Student · 1st year 1A</small></div></div>
+      <p>Hello! I am a Bachelor of Science in Information Systems student who enjoys drawing, creating DIY crafts, and exploring nature. These activities let me express my creativity and appreciate the beauty of the world around me. I am also interested in technology.</p>
+      <div class="motto">Create, explore, and grow.</div>
+      <h3>Educational background</h3>
+      <ul class="facts">
+        <li><b>College:</b> BS Information Systems, State University of Northern Negros</li>
+        <li><b>Senior High:</b> Accountancy, Business, and Management, Escalante National High School</li>
+        <li><b>Junior High:</b> Escalante National High School</li>
+        <li><b>Elementary:</b> Washington Elementary School</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<section id="accomplishments"><div class="wrap">
+  <h2>Academic accomplishments</h2>
+  <p class="lead">Activities we completed in ISC101. Our three projects are in the next section.</p>
+  <div class="grid">
+    <article class="card"><small>Activity</small><h3>Basic HTML practice</h3><p>We learned how to write simple HTML and used it to build this portfolio.</p></article>
+    <article class="card"><small>Activity</small><h3>Class report presentation</h3><p>We prepared a class report and presented it in front of our classmates.</p></article>
+    <article class="card"><small>Group activity</small><h3>Typing Skills</h3><p>These typing activities helped us practice typing with better speed and accuracy. They also taught us the importance of proper finger placement and focus.</p></article>
+    <article class="card"><small>Activity</small><h3>Digital outputs</h3><p>We created digital outputs with computer applications, including infographics, a timeline and a data chart.</p></article>
+  </div>
+</div></section>
+
+<section id="projects" class="proj"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card">
+      <a class="shot" href="images/project1.jpg" target="_blank" rel="noopener"><span>Add images/project1.jpg</span><img src="images/project1.jpg" alt="Lynn Conway infographic" onerror="this.style.display='none'"></a>
+      <small>Project 1</small><h3>Gender Diversity in Computing</h3>
+      <p>This infographic honors Lynn Conway, a computer scientist whose chip design methods opened the field to students and small teams, and whose story shows why fair treatment in tech matters.</p>
+      <details><summary>Key points</summary><ul>
+        <li>Specialty: computer chip design and computer architecture.</li>
+        <li>Co-wrote a famous chip design textbook with Carver Mead and taught a landmark course at MIT in 1978.</li>
+        <li>In 2020, IBM publicly apologized for firing her in 1968.</li>
+        <li>Sources: Columbia Engineering, National Inventors Hall of Fame, ETHW, Michigan Engineering News.</li>
+      </ul></details>
+    </article>
+    <article class="card">
+      <a class="shot" href="images/project2.jpg" target="_blank" rel="noopener"><span>Add images/project2.jpg</span><img src="images/project2.jpg" alt="Timeline of computer milestones" onerror="this.style.display='none'"></a>
+      <small>Project 2</small><h3>Timeline Milestone of Computer</h3>
+      <p>This timeline follows ten milestones in computing, from the Leibniz Calculator in 1673 to Web 2.0 in the 2000s, with the inventor and the importance of each one.</p>
+      <details><summary>Milestones</summary><ul>
+        <li>1673 Leibniz Calculator</li><li>1936–1938 Zuse Z1</li><li>1949 EDSAC</li><li>1950s Magnetic core memory</li><li>1964 IBM System/360</li><li>1970s–1990s Floppy disk</li><li>1977 Apple II</li><li>1984 Apple Macintosh</li><li>1995 Windows 95</li><li>2000s Web 2.0</li>
+      </ul></details>
+    </article>
+    <article class="card wide">
+      <small>Project 3</small><h3>Data and Information</h3>
+      <p>In this activity we turned the quiz scores of ten students into useful information by finding the average, charting the scores, and deciding who needs extra support.</p>
+      <div class="stats"><span>Total: 800</span><span>Average: 80</span><span>Highest: 95 (Student 5)</span><span>Lowest: 60 (Student 10)</span></div>
+      <div class="chart" role="img" aria-label="Bar chart of quiz scores for ten students with an average of 80">
+        <div style="height:85%"><span>85</span></div><div style="height:90%"><span>90</span></div><div class="low" style="height:75%"><span>75</span></div><div style="height:80%"><span>80</span></div><div style="height:95%"><span>95</span></div><div class="low" style="height:70%"><span>70</span></div><div style="height:88%"><span>88</span></div><div class="low" style="height:65%"><span>65</span></div><div style="height:92%"><span>92</span></div><div class="low" style="height:60%"><span>60</span></div>
+      </div>
+      <div class="labels"><span>S1</span><span>S2</span><span>S3</span><span>S4</span><span>S5</span><span>S6</span><span>S7</span><span>S8</span><span>S9</span><span>S10</span></div>
+      <p class="key"><i style="background:#B8D8F0"></i>Below the average of 80 &nbsp; <i style="background:#3A78B0"></i>At or above the average</p>
+      <details open><summary>What the data tells us</summary><ul>
+        <li>The class average is 80, so the students performed fairly well overall.</li>
+        <li>Students 3, 6, 8 and 10 scored below average and may need extra guidance and practice.</li>
+        <li>Recommendation: give practice activities to the students below average, and keep supporting everyone’s progress.</li>
+        <li>Accurate data matters because wrong data leads to wrong decisions.</li>
+      </ul></details>
+    </article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills and knowledge</h2>
+  <p class="lead">Skills we are developing through our lessons, classroom activities, and personal experiences.</p>
+  <div class="grid">
+    <article class="card"><h3>Computer skills</h3><ul class="skills"><li>Using computer applications</li><li>Basic HTML practice</li><li>Creating digital outputs</li></ul></article>
+    <article class="card"><h3>Communication</h3><ul class="skills"><li>Sharing ideas clearly</li><li>Preparing class reports</li><li>Speaking in front of others</li></ul></article>
+    <article class="card"><h3>Problem-solving</h3><ul class="skills"><li>Practicing logical thinking</li><li>Learning Rubik’s Cube moves</li><li>Being patient with challenges</li></ul></article>
+    <article class="card"><h3>Personal skills</h3><ul class="skills"><li>Teamwork and collaboration</li><li>Creativity and responsibility</li><li>Time management</li></ul></article>
+  </div>
+</div></section>
+
+<section id="reflection"><div class="wrap">
+  <h2>My reflection</h2>
+  <div class="refl">
+    <blockquote>Our learning journey has taught us that improvement takes time, effort, and patience. Some activities may be challenging, but they help us discover what we can do and what we still need to improve.</blockquote>
+    <blockquote>Creating projects, participating in group activities, and presenting a report have helped us become more responsible and confident. We also learned that trying something new, even when it feels difficult, can lead to meaningful progress.</blockquote>
+    <blockquote>We know we still have many things to learn, especially in technology and communication. We will continue practicing, accepting challenges, and doing our best to reach our goals.</blockquote>
+  </div>
+</div></section>
+
+<footer>© 2026 Our Digital Academic Portfolio · Designed with dedication</footer>
+</body>
+</html>
